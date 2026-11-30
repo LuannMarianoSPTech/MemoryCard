@@ -59,7 +59,7 @@ Cada plataforma tem uma identidade visual própria, enquanto os componentes de n
 | Recurso | Link |
 | --- | --- |
 | 📋 Trello (organização das tarefas) | [trello.com/b/r81lukn8/memorycard](https://trello.com/b/r81lukn8/memorycard) |
-| 📄 Documentação | *Em breve* |
+| 📄 Documentação | (https://bandteccom-my.sharepoint.com/:w:/g/personal/luann_mariano_sptech_school/cQo1gRH3v-VuQZLCUUPvKdU1EgUBSKM75E6z4kc7A4ncH35OLQ) |
 | 🎞️ Slides da apresentação (Canva) | [Acessar slides](https://canva.link/3hjb0h65rne49c4) |
 
 ## 💙 Sobre o projeto
